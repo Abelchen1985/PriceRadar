@@ -1,6 +1,21 @@
 {
   "alerts": [
     {
+      "id": "alert-1796071891046-uh9o",
+      "timestamp": "2026-11-30T20:51:31.046Z",
+      "email": "alerts@example.com",
+      "itemTitle": "AMD Ryzen 7 7800X3D 8-Core Gaming Desktop Processor",
+      "oldPrice": 449,
+      "newPrice": 429.99,
+      "dropPercent": 4.2,
+      "allTimeLow": 429.99,
+      "isAllTimeLow": true,
+      "retailer": "Micro Center",
+      "retailerUrl": "https://www.microcenter.com/product/674503/amd-ryzen-7-7800x3d-raphael-am5-42ghz-8-core-boxed-processor-heatsink-not-included",
+      "triggerReason": "Verified price $429.99 matches or beats all-time low $429.99",
+      "status": "delivered"
+    },
+    {
       "id": "alert-1796019912107-71ru",
       "timestamp": "2026-11-30T06:25:12.107Z",
       "email": "alerts@example.com",
@@ -723,21 +738,6 @@
     {
       "id": "alert-1794616842916-imrw",
       "timestamp": "2026-11-14T00:40:42.916Z",
-      "email": "alerts@example.com",
-      "itemTitle": "AMD Ryzen 7 7800X3D 8-Core Gaming Desktop Processor",
-      "oldPrice": 449,
-      "newPrice": 429.99,
-      "dropPercent": 4.2,
-      "allTimeLow": 429.99,
-      "isAllTimeLow": true,
-      "retailer": "Micro Center",
-      "retailerUrl": "https://www.microcenter.com/product/674503/amd-ryzen-7-7800x3d-raphael-am5-42ghz-8-core-boxed-processor-heatsink-not-included",
-      "triggerReason": "Verified price $429.99 matches or beats all-time low $429.99",
-      "status": "delivered"
-    },
-    {
-      "id": "alert-1794597297003-mtrz",
-      "timestamp": "2026-11-13T19:14:57.003Z",
       "email": "alerts@example.com",
       "itemTitle": "AMD Ryzen 7 7800X3D 8-Core Gaming Desktop Processor",
       "oldPrice": 449,
